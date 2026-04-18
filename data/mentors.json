@@ -1,0 +1,206 @@
+{
+  "leadership_types": {
+    "visionary": {
+      "name": "비전형",
+      "description": "미래를 설계하고 새로운 가치를 창조하는 리더십",
+      "emoji": "🔭",
+      "color": "#6C5CE7",
+      "strengths": ["창의적 사고력", "미래 설계 능력", "혁신적 문제 해결", "영감을 주는 소통"],
+      "growth": "구성원들의 현실적 어려움에도 귀 기울여 보세요."
+    },
+    "servant": {
+      "name": "봉사형",
+      "description": "타인을 먼저 섬기며 구성원의 성장을 도모하는 리더십",
+      "emoji": "🤝",
+      "color": "#00B894",
+      "strengths": ["헌신적 태도", "팀원 성장 지원", "신뢰 구축 능력", "겸손한 리더십"],
+      "growth": "자신의 비전도 적극적으로 표현해 보세요."
+    },
+    "transformational": {
+      "name": "변혁형",
+      "description": "기존 질서에 도전하고 사회 변화를 주도하는 리더십",
+      "emoji": "🔥",
+      "color": "#E17055",
+      "strengths": ["강한 실행력", "변화 주도 능력", "용기 있는 도전", "문제의 본질 파악"],
+      "growth": "감성적 소통과 팀원과의 유대감을 강화해 보세요."
+    },
+    "emotional": {
+      "name": "감성형",
+      "description": "공감과 진정성으로 깊은 신뢰를 형성하는 리더십",
+      "emoji": "💖",
+      "color": "#FD79A8",
+      "strengths": ["깊은 공감 능력", "진정성 있는 소통", "신뢰 관계 형성", "감정 지능"],
+      "growth": "논리적 분석력과 결단력도 함께 키워 보세요."
+    },
+    "democratic": {
+      "name": "민주형",
+      "description": "다양한 의견 수렴과 합의 기반 의사결정을 이끄는 리더십",
+      "emoji": "⚖️",
+      "color": "#0984E3",
+      "strengths": ["공정한 의사결정", "다양성 존중", "합의 도출 능력", "팀워크 촉진"],
+      "growth": "때로는 신속한 결단력도 발휘해 보세요."
+    }
+  },
+  "mentors": [
+    {
+      "id": 1, "name": "세종대왕", "type": "visionary",
+      "era": "조선시대 (1397-1450)",
+      "core_message": "한글 창제로 지식의 민주화 실현",
+      "philosophy": "백성이 글을 알아야 나라가 바로 선다. 지식은 소수의 것이 아니라 모든 백성의 것이다.",
+      "keywords": ["한글 창제", "집현전", "과학기술", "민본주의"],
+      "quote": "나랏말싸미 듕귁에 달아 문자와로 서로 사맛디 아니할쎄"
+    },
+    {
+      "id": 2, "name": "스티브 잡스", "type": "visionary",
+      "era": "현대 (1955-2011)",
+      "core_message": "기술과 인문학 융합으로 세상 변화",
+      "philosophy": "기술만으로는 충분하지 않다. 기술과 인문학의 교차점에서 위대한 혁신이 탄생한다.",
+      "keywords": ["혁신", "디자인 씽킹", "기술-인문 융합", "Think Different"],
+      "quote": "Stay hungry, stay foolish."
+    },
+    {
+      "id": 3, "name": "일론 머스크", "type": "visionary",
+      "era": "현대 (1971-)",
+      "core_message": "우주 탐사와 지속가능 에너지 비전",
+      "philosophy": "인류가 다행성 종이 되어야 한다는 장기적 비전을 가지고, 불가능해 보이는 목표에 도전한다.",
+      "keywords": ["SpaceX", "Tesla", "지속가능 에너지", "다행성 문명"],
+      "quote": "When something is important enough, you do it even if the odds are not in your favor."
+    },
+    {
+      "id": 4, "name": "BTS RM", "type": "visionary",
+      "era": "현대 (1994-)",
+      "core_message": "음악으로 글로벌 문화 변혁 주도",
+      "philosophy": "자신을 사랑하는 것에서 시작해, 음악과 메시지로 전 세계 청소년에게 영감을 준다.",
+      "keywords": ["자기 사랑", "글로벌 소통", "UN 연설", "문화 리더십"],
+      "quote": "나 자신을 사랑하는 것이 세상을 바꾸는 시작입니다."
+    },
+    {
+      "id": 5, "name": "이순신", "type": "servant",
+      "era": "조선시대 (1545-1598)",
+      "core_message": "백성과 부하를 위한 책임·희생 리더",
+      "philosophy": "리더는 가장 앞에서 위험을 감수하고, 가장 뒤에서 공을 나눈다.",
+      "keywords": ["책임감", "희생정신", "거북선", "필사즉생"],
+      "quote": "죽고자 하면 살고, 살고자 하면 죽는다."
+    },
+    {
+      "id": 6, "name": "넬슨 만델라", "type": "servant",
+      "era": "현대 (1918-2013)",
+      "core_message": "용서와 화해로 국가 통합 실현",
+      "philosophy": "27년간의 감옥 생활에서도 원망 대신 용서를 선택하고, 화해를 통해 국가를 하나로 만들었다.",
+      "keywords": ["용서", "화해", "인종 평등", "국가 통합"],
+      "quote": "It always seems impossible until it's done."
+    },
+    {
+      "id": 7, "name": "마더 테레사", "type": "servant",
+      "era": "현대 (1910-1997)",
+      "core_message": "소외된 이들을 위한 평생 헌신",
+      "philosophy": "작은 일에서부터 큰 사랑을 실천하라. 가장 낮은 곳에서 섬기는 것이 가장 위대한 리더십이다.",
+      "keywords": ["헌신", "봉사", "무조건적 사랑", "겸손"],
+      "quote": "작은 일에서 충실한 것이 위대한 일의 시작이다."
+    },
+    {
+      "id": 8, "name": "유재석", "type": "servant",
+      "era": "현대 (1972-)",
+      "core_message": "겸손과 배려로 동료를 빛나게 함",
+      "philosophy": "리더는 자신이 빛나는 것이 아니라, 함께하는 사람들을 빛나게 만드는 사람이다.",
+      "keywords": ["겸손", "배려", "팀워크", "꾸준함"],
+      "quote": "제가 잘하는 게 아니라 함께하는 분들이 잘하시는 겁니다."
+    },
+    {
+      "id": 9, "name": "마틴 루서 킹", "type": "transformational",
+      "era": "현대 (1929-1968)",
+      "core_message": "비폭력으로 인종 평등의 역사 전환",
+      "philosophy": "어둠으로 어둠을 몰아낼 수 없다. 오직 빛만이 할 수 있다.",
+      "keywords": ["비폭력", "인종 평등", "시민권 운동", "꿈"],
+      "quote": "I have a dream."
+    },
+    {
+      "id": 10, "name": "간디", "type": "transformational",
+      "era": "현대 (1869-1948)",
+      "core_message": "비폭력 불복종으로 제국주의에 저항",
+      "philosophy": "네가 보고 싶은 변화, 네 자신이 먼저 그 변화가 되어라.",
+      "keywords": ["비폭력 불복종", "자주독립", "진리", "소금 행진"],
+      "quote": "세상에서 보고 싶은 변화가 있다면, 당신이 그 변화가 되어라."
+    },
+    {
+      "id": 11, "name": "말랄라", "type": "transformational",
+      "era": "현대 (1997-)",
+      "core_message": "여성 교육권을 위해 목숨 건 투쟁",
+      "philosophy": "한 명의 아이, 한 명의 교사, 한 권의 책, 한 자루의 펜이 세상을 바꿀 수 있다.",
+      "keywords": ["교육권", "여성 인권", "용기", "노벨 평화상"],
+      "quote": "한 아이, 한 교사, 한 권의 책, 한 자루의 펜이 세상을 바꿀 수 있습니다."
+    },
+    {
+      "id": 12, "name": "백종원", "type": "transformational",
+      "era": "현대 (1966-)",
+      "core_message": "외식업 혁신과 대중화로 산업 변혁",
+      "philosophy": "요리의 본질은 어려운 것을 쉽게, 비싼 것을 합리적으로 만드는 것이다.",
+      "keywords": ["외식업 혁신", "대중화", "현장 경영", "솔직함"],
+      "quote": "기본에 충실하면 특별해집니다."
+    },
+    {
+      "id": 13, "name": "오프라 윈프리", "type": "emotional",
+      "era": "현대 (1954-)",
+      "core_message": "공감·소통으로 수백만에게 영감",
+      "philosophy": "모든 사람에게는 이야기가 있고, 그 이야기는 들릴 가치가 있다.",
+      "keywords": ["공감", "경청", "자기 성장", "미디어 리더십"],
+      "quote": "Turn your wounds into wisdom."
+    },
+    {
+      "id": 14, "name": "아이유", "type": "emotional",
+      "era": "현대 (1993-)",
+      "core_message": "진정성 있는 소통과 기부로 교감",
+      "philosophy": "진심은 반드시 통한다. 재능과 영향력은 나누기 위해 존재한다.",
+      "keywords": ["진정성", "소통", "기부", "성장"],
+      "quote": "좋은 사람이 좋은 음악을 만듭니다."
+    },
+    {
+      "id": 15, "name": "손흥민", "type": "emotional",
+      "era": "현대 (1992-)",
+      "core_message": "겸손과 성실함으로 감동을 전달",
+      "philosophy": "재능보다 노력, 실력보다 태도가 중요하다.",
+      "keywords": ["성실", "겸손", "긍정", "도전"],
+      "quote": "재능은 한계가 있지만, 노력은 끝이 없습니다."
+    },
+    {
+      "id": 16, "name": "다이애나 비", "type": "emotional",
+      "era": "현대 (1961-1997)",
+      "core_message": "약자에 대한 진심 어린 공감",
+      "philosophy": "왕실의 권위보다 사람의 마음이 중요하다.",
+      "keywords": ["공감", "인도주의", "진심", "약자 보호"],
+      "quote": "사람들의 마음속에 있는 여왕이 되고 싶습니다."
+    },
+    {
+      "id": 17, "name": "링컨", "type": "democratic",
+      "era": "현대 (1809-1865)",
+      "core_message": "적을 등용하며 통합의 정치 실천",
+      "philosophy": "적을 친구로 만들면 적이 사라진다. 다양한 관점을 존중하고 통합하는 것이 민주주의의 핵심이다.",
+      "keywords": ["통합", "관용", "노예 해방", "팀 오브 라이벌스"],
+      "quote": "적을 친구로 만들 때 나는 적을 물리친 것이다."
+    },
+    {
+      "id": 18, "name": "앙겔라 메르켈", "type": "democratic",
+      "era": "현대 (1954-)",
+      "core_message": "합의와 협상으로 유럽을 리드",
+      "philosophy": "서두르지 않되 포기하지 않는다. 데이터와 논리를 기반으로 합의를 이끌어내는 것이 진정한 리더십이다.",
+      "keywords": ["합의", "협상", "데이터 기반", "인내"],
+      "quote": "변화는 기회입니다."
+    },
+    {
+      "id": 19, "name": "김연아", "type": "democratic",
+      "era": "현대 (1990-)",
+      "core_message": "후배와 함께 성장하는 스포츠 문화",
+      "philosophy": "혼자 잘하는 것보다 함께 성장하는 것이 중요하다.",
+      "keywords": ["멘토링", "후배 육성", "스포츠 문화", "함께 성장"],
+      "quote": "저 혼자만의 성공이 아니라 함께하는 성장이 중요합니다."
+    },
+    {
+      "id": 20, "name": "제프 베이조스", "type": "democratic",
+      "era": "현대 (1964-)",
+      "core_message": "고객 중심 데이터 기반 의사결정",
+      "philosophy": "고객에게 집착하고, 데이터로 결정하되 직감도 존중하라.",
+      "keywords": ["고객 중심", "데이터 기반", "장기적 사고", "Day 1 정신"],
+      "quote": "Your brand is what people say about you when you're not in the room."
+    }
+  ]
+}

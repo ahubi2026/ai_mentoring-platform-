@@ -1,0 +1,230 @@
+{
+  "diagnosis_info": {
+    "title": "나는 어떤 리더일까?",
+    "subtitle": "각 상황에서 가장 자연스러운 행동을 선택해 주세요.",
+    "total_questions": 20,
+    "types": ["visionary", "servant", "transformational", "emotional", "democratic"]
+  },
+  "questions": [
+    {
+      "id": 1,
+      "situation": "학교 축제 준비 위원회에서 의견 충돌이 생겼습니다.",
+      "question": "팀원들이 서로 다른 주제를 원해 회의가 길어지고 있습니다. 당신은 어떻게 하겠습니까?",
+      "choices": [
+        {"text": "각자의 의견을 끝까지 듣고, 모두가 만족할 수 있는 절충안을 찾는다.", "scores": {"democratic": 3, "emotional": 1}},
+        {"text": "가장 현실적으로 실행 가능한 안을 분석하여 논리적으로 설득한다.", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "지금 당장 투표를 통해 결정하고 빠르게 실행에 옮긴다.", "scores": {"transformational": 3, "democratic": 1}},
+        {"text": "책임자로서 최종 결정을 내리고 팀원들에게 역할을 배분한다.", "scores": {"servant": 3, "visionary": 1}}
+      ]
+    },
+    {
+      "id": 2,
+      "situation": "반 친구가 부당하게 누명을 쓰는 상황을 목격했습니다.",
+      "question": "아무도 나서지 않는 상황에서 당신은 어떻게 행동하겠습니까?",
+      "choices": [
+        {"text": "즉시 나서서 친구의 억울함을 공개적으로 밝힌다.", "scores": {"transformational": 3, "servant": 1}},
+        {"text": "증거를 모아 선생님께 조용히 사실을 알린다.", "scores": {"democratic": 3, "visionary": 1}},
+        {"text": "친구를 위로하고, 함께 해결 방법을 찾아본다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "비슷한 일이 반복되지 않도록 학급 규칙 개선을 제안한다.", "scores": {"visionary": 3, "democratic": 1}}
+      ]
+    },
+    {
+      "id": 3,
+      "situation": "조별 과제에서 한 팀원이 맡은 역할을 하지 않고 있습니다.",
+      "question": "프로젝트 마감이 다가오는데, 당신은 어떻게 하겠습니까?",
+      "choices": [
+        {"text": "그 친구의 사정을 먼저 물어보고 도울 수 있는 부분을 찾는다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "팀 전체 회의를 열어 역할을 재분배하고 합의한다.", "scores": {"democratic": 3, "emotional": 1}},
+        {"text": "내가 대신 그 부분을 맡아서 프로젝트를 완성시킨다.", "scores": {"servant": 3, "transformational": 1}},
+        {"text": "솔직하게 문제점을 이야기하고 개선 방안을 함께 찾는다.", "scores": {"transformational": 3, "visionary": 1}}
+      ]
+    },
+    {
+      "id": 4,
+      "situation": "동아리 발표 대회 당일, 핵심 발표자가 갑자기 못 오게 되었습니다.",
+      "question": "남은 시간이 얼마 없는 상황에서 당신의 대처는?",
+      "choices": [
+        {"text": "이 상황을 기회로 삼아 더 창의적인 발표 방식으로 바꿔본다.", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "팀원들의 불안감을 먼저 달래고 함께 할 수 있다고 격려한다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "남은 팀원들과 긴급 회의를 열어 역할을 재분배한다.", "scores": {"democratic": 3, "servant": 1}},
+        {"text": "내가 직접 발표를 맡되, 아픈 친구의 공로를 반드시 언급한다.", "scores": {"servant": 3, "emotional": 1}}
+      ]
+    },
+    {
+      "id": 5,
+      "situation": "학급 반장으로서 학교에 건의할 사항이 생겼습니다.",
+      "question": "학생들의 요구사항을 어떻게 전달하겠습니까?",
+      "choices": [
+        {"text": "학급 회의를 열어 모두의 의견을 모으고 합의된 내용을 건의한다.", "scores": {"democratic": 3, "servant": 1}},
+        {"text": "학교의 미래 비전과 연결해서 변화의 필요성을 큰 그림으로 제시한다.", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "선생님과 개인적으로 만나 학생들의 마음을 진솔하게 전달한다.", "scores": {"emotional": 3, "democratic": 1}},
+        {"text": "기존 방식의 문제를 데이터로 정리하고 혁신적 대안을 강하게 주장한다.", "scores": {"transformational": 3, "visionary": 1}}
+      ]
+    },
+    {
+      "id": 6,
+      "situation": "봉사활동에서 역할을 선택할 수 있습니다.",
+      "question": "당신이 가장 하고 싶은 역할은?",
+      "choices": [
+        {"text": "새로운 봉사 프로그램을 기획하고 참가자를 모집하는 역할", "scores": {"visionary": 3, "democratic": 1}},
+        {"text": "현장에서 가장 힘든 일을 묵묵히 맡아서 하는 역할", "scores": {"servant": 3, "transformational": 1}},
+        {"text": "봉사 대상자와 진심으로 소통하고 마음을 나누는 역할", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "기존 봉사 방식의 비효율을 개선해서 더 큰 영향을 만드는 역할", "scores": {"transformational": 3, "visionary": 1}}
+      ]
+    },
+    {
+      "id": 7,
+      "situation": "학교에서 새로운 방과후 프로그램을 만들 기회가 주어졌습니다.",
+      "question": "어떤 프로그램을 제안하겠습니까?",
+      "choices": [
+        {"text": "미래 기술(AI, 코딩 등)을 배우며 프로젝트를 만드는 창작 프로그램", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "선후배가 함께 멘토링하며 서로 돕는 학습 공동체 프로그램", "scores": {"servant": 3, "democratic": 1}},
+        {"text": "학생들의 설문을 바탕으로 가장 많은 학생이 원하는 프로그램", "scores": {"democratic": 3, "emotional": 1}},
+        {"text": "지역 사회의 실제 문제를 해결하는 프로젝트 기반 활동 프로그램", "scores": {"transformational": 3, "democratic": 1}}
+      ]
+    },
+    {
+      "id": 8,
+      "situation": "SNS에 글을 올린다면?",
+      "question": "당신이 주로 공유하는 내용은?",
+      "choices": [
+        {"text": "미래 트렌드나 영감을 주는 아이디어, 새로운 프로젝트 소식", "scores": {"visionary": 3, "emotional": 1}},
+        {"text": "주변 사람들의 좋은 점이나 감사한 일, 응원 메시지", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "사회 문제에 대한 의견이나 변화를 촉구하는 내용", "scores": {"transformational": 3, "democratic": 1}},
+        {"text": "일상의 감정이나 느낌, 진솔한 이야기", "scores": {"emotional": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 9,
+      "situation": "후배가 '나는 리더가 될 수 없을 것 같다'고 말합니다.",
+      "question": "당신은 어떻게 응답하겠습니까?",
+      "choices": [
+        {"text": "'네가 이루고 싶은 꿈이 뭐야? 그 꿈을 향해 가는 게 바로 리더십이야'", "scores": {"visionary": 3, "emotional": 1}},
+        {"text": "'내가 도와줄게. 같이 하나씩 해보면서 자신감을 쌓아보자'", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "'리더는 타고나는 게 아니야. 지금부터 행동하면 충분히 변할 수 있어'", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "'그런 마음이 드는 게 당연해. 나도 그랬어. 네 이야기를 더 들려줘'", "scores": {"emotional": 3, "democratic": 1}}
+      ]
+    },
+    {
+      "id": 10,
+      "situation": "시험 전날, 친구가 '답을 좀 알려달라'고 부탁합니다.",
+      "question": "당신의 반응은?",
+      "choices": [
+        {"text": "답 대신 효율적으로 공부하는 나만의 방법을 알려준다.", "scores": {"visionary": 3, "servant": 1}},
+        {"text": "밤새 같이 공부해주겠다고 제안하고 실제로 함께 공부한다.", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "단호하게 거절하되, 부정행위가 본인에게 해가 되는 이유를 설명한다.", "scores": {"transformational": 3, "democratic": 1}},
+        {"text": "불안한 마음을 이해해주면서 스스로 할 수 있다고 진심으로 격려한다.", "scores": {"emotional": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 11,
+      "situation": "학교에서 '자유 프로젝트'를 할 기회가 주어졌습니다.",
+      "question": "어떤 프로젝트를 하겠습니까?",
+      "choices": [
+        {"text": "아무도 시도하지 않은 새로운 분야를 탐구하는 실험적 프로젝트", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "학교나 지역사회에 실질적으로 도움이 되는 봉사형 프로젝트", "scores": {"servant": 3, "democratic": 1}},
+        {"text": "학교의 불합리한 규칙이나 시스템을 개선하는 캠페인 프로젝트", "scores": {"transformational": 3, "democratic": 1}},
+        {"text": "여러 친구와 협업해서 각자의 강점을 살린 종합 프로젝트", "scores": {"democratic": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 12,
+      "situation": "열심히 준비한 대회에서 예선 탈락했습니다.",
+      "question": "당신의 첫 반응은?",
+      "choices": [
+        {"text": "이번 경험을 바탕으로 더 큰 대회에 도전할 새로운 계획을 세운다.", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "함께 준비한 팀원들에게 고생했다고 먼저 말하고 위로한다.", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "탈락 원인을 냉정하게 분석하고 무엇을 바꿔야 할지 정리한다.", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "팀원들과 함께 회고 미팅을 하고 다음 계획에 대해 의견을 모은다.", "scores": {"democratic": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 13,
+      "situation": "주말에 자유 시간이 생겼습니다.",
+      "question": "가장 하고 싶은 활동은?",
+      "choices": [
+        {"text": "새로운 기술이나 트렌드에 대한 영상이나 책을 보며 아이디어를 얻는다.", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "도움이 필요한 이웃이나 친구를 찾아가 시간을 함께 보낸다.", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "좋아하는 사람들과 만나서 깊은 대화를 나눈다.", "scores": {"emotional": 3, "democratic": 1}},
+        {"text": "친구들과 함께 뭘 할지 정하고 다 같이 즐길 수 있는 활동을 한다.", "scores": {"democratic": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 14,
+      "situation": "AI가 대부분의 업무를 대신하는 미래가 왔습니다.",
+      "question": "리더로서 가장 중요한 역할은 무엇이라고 생각합니까?",
+      "choices": [
+        {"text": "AI와 인간이 함께할 새로운 미래를 설계하고 비전을 제시하는 것", "scores": {"visionary": 3, "democratic": 1}},
+        {"text": "AI로 인해 어려움을 겪는 사람들을 보살피고 지원하는 것", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "AI 시대에 맞는 새로운 교육과 사회 시스템을 만들어가는 것", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "기술 발전 속에서도 인간다운 감성과 유대를 지켜나가는 것", "scores": {"emotional": 3, "servant": 1}}
+      ]
+    },
+    {
+      "id": 15,
+      "situation": "친구들이 당신을 한마디로 표현한다면?",
+      "question": "가장 듣고 싶은 말은?",
+      "choices": [
+        {"text": "'쟤는 항상 새로운 아이디어가 넘쳐. 미래를 보는 눈이 있어'", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "'쟤는 항상 남을 먼저 챙겨. 진짜 믿을 수 있는 사람이야'", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "'쟤가 하면 뭐든 달라져. 진짜 변화를 만드는 사람이야'", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "'쟤랑 이야기하면 마음이 편해져. 진심으로 공감해주는 사람이야'", "scores": {"emotional": 3, "democratic": 1}}
+      ]
+    },
+    {
+      "id": 16,
+      "situation": "새 학기 첫날, 반에 전학생이 왔습니다.",
+      "question": "당신은 어떻게 하겠습니까?",
+      "choices": [
+        {"text": "먼저 다가가서 학교생활에 필요한 것들을 하나하나 알려준다.", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "전학생이 편하게 적응할 수 있도록 반 친구들에게 협조를 구한다.", "scores": {"democratic": 3, "servant": 1}},
+        {"text": "전학생의 기분과 감정을 살피며 편안하게 대화를 나눈다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "전학생의 특기나 관심사를 파악해 어울릴 수 있는 동아리를 추천한다.", "scores": {"visionary": 3, "democratic": 1}}
+      ]
+    },
+    {
+      "id": 17,
+      "situation": "학교 규칙 중 학생들에게 불합리하다고 느껴지는 것이 있습니다.",
+      "question": "당신은 어떻게 행동하겠습니까?",
+      "choices": [
+        {"text": "학생회를 통해 공식적으로 의견을 모아 개선안을 제출한다.", "scores": {"democratic": 3, "transformational": 1}},
+        {"text": "왜 그 규칙이 문제인지 근거를 모아 대안을 제시한다.", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "규칙 때문에 힘들어하는 친구들의 이야기를 먼저 듣고 공감한다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "더 나은 학교 문화를 위한 새로운 비전을 제안한다.", "scores": {"visionary": 3, "transformational": 1}}
+      ]
+    },
+    {
+      "id": 18,
+      "situation": "친한 친구 두 명이 심하게 다투고 있습니다.",
+      "question": "둘 다 당신에게 자기편을 들어달라고 합니다. 당신은?",
+      "choices": [
+        {"text": "양쪽 모두의 이야기를 듣고 중간에서 화해할 수 있도록 돕는다.", "scores": {"servant": 3, "democratic": 1}},
+        {"text": "각각 따로 만나서 속마음을 들어주고 서로의 감정을 이해하게 돕는다.", "scores": {"emotional": 3, "servant": 1}},
+        {"text": "셋이 함께 모여서 각자의 입장을 공평하게 이야기하는 자리를 만든다.", "scores": {"democratic": 3, "transformational": 1}},
+        {"text": "갈등의 근본 원인을 파악하고 두 사람 모두에게 솔직하게 말한다.", "scores": {"transformational": 3, "visionary": 1}}
+      ]
+    },
+    {
+      "id": 19,
+      "situation": "당신이 속한 모둠이 어려운 과제를 받았습니다.",
+      "question": "모둠을 이끌어가는 당신의 방식은 무엇입니까?",
+      "choices": [
+        {"text": "각 팀원의 강점을 파악하고 역할을 최적으로 배분한다.", "scores": {"visionary": 3, "democratic": 1}},
+        {"text": "어려운 부분을 내가 직접 맡아서 팀원들의 부담을 줄여준다.", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "새로운 접근 방식을 제안하여 과제를 더 흥미롭게 만든다.", "scores": {"transformational": 3, "visionary": 1}},
+        {"text": "팀원 모두가 의견을 낼 수 있는 분위기를 만들고 함께 해결책을 찾는다.", "scores": {"democratic": 3, "emotional": 1}}
+      ]
+    },
+    {
+      "id": 20,
+      "situation": "졸업을 앞두고 후배들에게 메시지를 남길 수 있습니다.",
+      "question": "당신이 남기고 싶은 메시지는?",
+      "choices": [
+        {"text": "'큰 꿈을 꾸고 그 꿈을 향해 과감하게 도전하세요.'", "scores": {"visionary": 3, "transformational": 1}},
+        {"text": "'주변 사람들을 소중히 여기세요. 진짜 리더는 함께하는 사람입니다.'", "scores": {"servant": 3, "emotional": 1}},
+        {"text": "'불합리한 것에 맞서 변화를 두려워하지 마세요.'", "scores": {"transformational": 3, "democratic": 1}},
+        {"text": "'서로의 이야기에 귀 기울이세요. 공감이 세상을 바꿉니다.'", "scores": {"emotional": 3, "democratic": 1}}
+      ]
+    }
+  ]
+}
